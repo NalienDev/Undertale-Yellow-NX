@@ -1,0 +1,48 @@
+{
+  "resourceType": "GMTileSet",
+  "resourceVersion": "1.0",
+  "name": "ts_waterfall_foreground_tileset",
+  "autoTileSets": [],
+  "macroPageTiles": {
+    "SerialiseHeight": 0,
+    "SerialiseWidth": 0,
+    "TileSerialiseData": [],
+  },
+  "out_columns": 3,
+  "out_tilehborder": 2,
+  "out_tilevborder": 2,
+  "parent": {
+    "name": "Waterfall",
+    "path": "folders/Tile Sets/Waterfall.yy",
+  },
+  "spriteId": {
+    "name": "_decompiled_ts_waterfall_foreground_tileset",
+    "path": "sprites/_decompiled_ts_waterfall_foreground_tileset/_decompiled_ts_waterfall_foreground_tileset.yy",
+  },
+  "spriteNoExport": true,
+  "textureGroupId": {
+    "name": "Waterfall",
+    "path": "texturegroups/Waterfall",
+  },
+  "tile_count": 7,
+  "tileAnimation": {
+    "FrameData": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+    ],
+    "SerialiseFrameCount": 1,
+  },
+  "tileAnimationFrames": [],
+  "tileAnimationSpeed": 15.00015,
+  "tileHeight": 48,
+  "tilehsep": 0,
+  "tilevsep": 0,
+  "tileWidth": 70,
+  "tilexoff": 0,
+  "tileyoff": 0,
+}
