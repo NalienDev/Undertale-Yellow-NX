@@ -5,5 +5,7 @@ Check out their repos here:
 https://github.com/SoraStream/ZeusNX/tree/main
 https://github.com/burnedpopcorn/UnderAnalyzer-Decompiler
 
+This project is on GameMaker runtime 2023.8.2.152
+
 # TODO
 - Persistent Saves
