@@ -10,6 +10,7 @@ https://github.com/SoraStream/ZeusNX/tree/main
 https://github.com/burnedpopcorn/UnderAnalyzer-Decompiler
 
 This project is on GameMaker runtime 2023.8.2.152
+Thanks to Ralcactus for helping getting saves to work
 
 Also in case anybody is wondering, AI was only used as guidance to find these tools and to fix my prod.keys file for building with ZeusNX, it was not used in code.
 # TODO
