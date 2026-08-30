@@ -4509,6 +4509,7 @@
     {"id":{"name":"spr_chujin_forward_stressed","path":"sprites/spr_chujin_forward_stressed/spr_chujin_forward_stressed.yy",},},
     {"id":{"name":"obj_intro_slide_1_parent","path":"objects/obj_intro_slide_1_parent/obj_intro_slide_1_parent.yy",},},
     {"id":{"name":"tile_layer_shift","path":"scripts/tile_layer_shift/tile_layer_shift.yy",},},
+    {"id":{"name":"scr_saving","path":"scripts/scr_saving/scr_saving.yy",},},
     {"id":{"name":"spr_jandroid_hand_destroy","path":"sprites/spr_jandroid_hand_destroy/spr_jandroid_hand_destroy.yy",},},
     {"id":{"name":"obj_intro_slide_1_new","path":"objects/obj_intro_slide_1_new/obj_intro_slide_1_new.yy",},},
     {"id":{"name":"tile_layer_show","path":"scripts/tile_layer_show/tile_layer_show.yy",},},

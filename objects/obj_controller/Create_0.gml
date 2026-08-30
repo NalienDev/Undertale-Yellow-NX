@@ -1,3 +1,9 @@
+var _id = -1;
+while (_id < 0)
+	_id = switch_accounts_select_account(true, false, false);
+
+global.account = _id;
+switch_accounts_open_user(global.account);
 global.down_key = 0;
 global.left_key = 0;
 global.right_key = 0;
