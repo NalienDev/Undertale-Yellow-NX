@@ -71,7 +71,7 @@ if (binding == false && control_test == false)
 
 gamepad_get_device_count();
 
-if (!gamepad_is_connected(0) || gamepad_is_supported() == false)
+if (!gamepad_any_is_connected() || gamepad_is_supported() == false)
 {
     binding = false;
     exit;
@@ -96,25 +96,25 @@ var pressedButton, pressedText;
 
 if (binding == true && waiter == 1)
 {
-    if (gamepad_button_check_pressed(0, gp_face1))
+    if (gamepad_any_button_check_pressed(gp_face1))
     {
         pressedText = "1(A)";
         pressedButton = 32769;
         waiter = 2;
     }
-    else if (gamepad_button_check_pressed(0, gp_face2))
+    else if (gamepad_any_button_check_pressed(gp_face2))
     {
         pressedText = "2(B)";
         pressedButton = 32770;
         waiter = 2;
     }
-    else if (gamepad_button_check_pressed(0, gp_face3))
+    else if (gamepad_any_button_check_pressed(gp_face3))
     {
         pressedText = "3(X)";
         pressedButton = 32771;
         waiter = 2;
     }
-    else if (gamepad_button_check_pressed(0, gp_face4))
+    else if (gamepad_any_button_check_pressed(gp_face4))
     {
         pressedText = "4(Y)";
         pressedButton = 32772;

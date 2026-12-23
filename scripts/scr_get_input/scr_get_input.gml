@@ -4,16 +4,16 @@ function scr_get_input()
         return global.live_result;
     
     scr_stick_press();
-    global.down_key = keyboard_check(vk_down) || gamepad_button_check(0, gp_padd) || gamepad_axis_value(0, gp_axislv);
-    global.left_key = keyboard_check(vk_left) || gamepad_button_check(0, gp_padl) || -gamepad_axis_value(0, gp_axislh);
-    global.right_key = keyboard_check(vk_right) || gamepad_button_check(0, gp_padr) || gamepad_axis_value(0, gp_axislh);
-    global.up_key = keyboard_check(vk_up) || gamepad_button_check(0, gp_padu) || -gamepad_axis_value(0, gp_axislv);
-    global.down_keyp = keyboard_check_pressed(vk_down) || gamepad_button_check_pressed(0, gp_padd) || down_stick;
-    global.left_keyp = keyboard_check_pressed(vk_left) || gamepad_button_check_pressed(0, gp_padl) || left_stick;
-    global.right_keyp = keyboard_check_pressed(vk_right) || gamepad_button_check_pressed(0, gp_padr) || right_stick;
-    global.up_keyp = keyboard_check_pressed(vk_up) || gamepad_button_check_pressed(0, gp_padu) || up_stick;
+    global.down_key = keyboard_check(vk_down) || gamepad_any_button_check(gp_padd) || gamepad_any_axis_value(gp_axislv);
+    global.left_key = keyboard_check(vk_left) || gamepad_any_button_check(gp_padl) || -gamepad_any_axis_value(gp_axislh);
+    global.right_key = keyboard_check(vk_right) || gamepad_any_button_check(gp_padr) || gamepad_any_axis_value(gp_axislh);
+    global.up_key = keyboard_check(vk_up) || gamepad_any_button_check(gp_padu) || -gamepad_any_axis_value(gp_axislv);
+    global.down_keyp = keyboard_check_pressed(vk_down) || gamepad_any_button_check_pressed(gp_padd) || down_stick;
+    global.left_keyp = keyboard_check_pressed(vk_left) || gamepad_any_button_check_pressed(gp_padl) || left_stick;
+    global.right_keyp = keyboard_check_pressed(vk_right) || gamepad_any_button_check_pressed(gp_padr) || right_stick;
+    global.up_keyp = keyboard_check_pressed(vk_up) || gamepad_any_button_check_pressed(gp_padu) || up_stick;
     
-    if (gamepad_button_check_pressed(0, gp_padd) + gamepad_button_check_pressed(0, gp_padu) + gamepad_button_check_pressed(0, gp_padl) + gamepad_button_check_pressed(0, gp_padr) + down_stick + left_stick + right_stick + up_stick + gamepad_button_check_pressed(0, global.button1) + gamepad_button_check_pressed(0, global.button2) + gamepad_button_check_pressed(0, global.button3) + instance_exists(obj_phone_controls))
+    if (gamepad_any_button_check_pressed(gp_padd) + gamepad_any_button_check_pressed(gp_padu) + gamepad_any_button_check_pressed(gp_padl) + gamepad_any_button_check_pressed(gp_padr) + down_stick + left_stick + right_stick + up_stick + gamepad_any_button_check_pressed(global.button1) + gamepad_any_button_check_pressed(global.button2) + gamepad_any_button_check_pressed(global.button3) + instance_exists(obj_phone_controls))
         global.using_gamepad = true;
     else if (keyboard_check(vk_anykey))
         global.using_gamepad = false;

@@ -12,13 +12,13 @@ function scr_controls_battle_heart_blue_up()
     }
     else if (global.player_1_using_gamepad == true && moveable == true)
     {
-        key_right = gamepad_button_check(0, global.player_1_control_gamepad_right);
-        key_left = -gamepad_button_check(0, global.player_1_control_gamepad_left);
-        key_down = gamepad_button_check(0, global.player_1_control_gamepad_down);
-        key_up = gamepad_button_check(0, global.player_1_control_gamepad_up);
-        key_down_release = gamepad_button_check_released(0, global.player_1_control_gamepad_down);
-        key_select = gamepad_button_check_pressed(0, global.player_1_control_gamepad_button_1) || gamepad_button_check_pressed(0, global.player_1_control_gamepad_button_4);
-        key_revert = gamepad_button_check(0, global.player_1_control_gamepad_button_2) || gamepad_button_check(0, global.player_1_control_gamepad_button_5);
+        key_right = gamepad_any_button_check(global.player_1_control_gamepad_right);
+        key_left = -gamepad_any_button_check(global.player_1_control_gamepad_left);
+        key_down = gamepad_any_button_check(global.player_1_control_gamepad_down);
+        key_up = gamepad_any_button_check(global.player_1_control_gamepad_up);
+        key_down_release = gamepad_any_button_check_released(global.player_1_control_gamepad_down);
+        key_select = gamepad_any_button_check_pressed(global.player_1_control_gamepad_button_1) || gamepad_any_button_check_pressed(global.player_1_control_gamepad_button_4);
+        key_revert = gamepad_any_button_check(global.player_1_control_gamepad_button_2) || gamepad_any_button_check(global.player_1_control_gamepad_button_5);
     }
     else
     {

@@ -4395,6 +4395,7 @@
     {"name":"obj_intro_slide_1_parent","order":1065,"path":"objects/obj_intro_slide_1_parent/obj_intro_slide_1_parent.yy",},
     {"name":"tile_layer_shift","order":1066,"path":"scripts/tile_layer_shift/tile_layer_shift.yy",},
     {"name":"scr_saving","order":1154,"path":"scripts/scr_saving/scr_saving.yy",},
+    {"name":"scr_gamepad_any","order":1155,"path":"scripts/scr_gamepad_any/scr_gamepad_any.yy",},
     {"name":"spr_jandroid_hand_destroy","order":1066,"path":"sprites/spr_jandroid_hand_destroy/spr_jandroid_hand_destroy.yy",},
     {"name":"obj_intro_slide_1_new","order":1066,"path":"objects/obj_intro_slide_1_new/obj_intro_slide_1_new.yy",},
     {"name":"tile_layer_show","order":1067,"path":"scripts/tile_layer_show/tile_layer_show.yy",},

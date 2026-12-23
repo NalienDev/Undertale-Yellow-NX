@@ -156,7 +156,7 @@ function scr_initialize()
     global.steal_list = ds_list_create();
     global.fast_travel_list = ds_list_create();
     global.encounter_list = ds_list_create();
-    gamepad_set_axis_deadzone(0, global.gamepad_deadzone);
+    gamepad_any_set_axis_deadzone(global.gamepad_deadzone);
     global.using_gamepad = false;
     global.pause_key = "C";
     global.action_key = "Z";
